@@ -1,0 +1,1 @@
+Welcome to the Tank Default Config. This config is for demo purposes and is a good way to get an overview of what apps are available with Tank and how Tank can integrate with an existing pipeline.
