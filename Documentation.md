@@ -1,4 +1,3 @@
-
 Welcome to the Tank Default Config. This config is for demo purposes and is a good way to get an 
 overview of what apps are available with Tank and how Tank can integrate with an existing pipeline.
 
@@ -24,5 +23,16 @@ the various supported applications. The Shot structure looks like this:
 </center>
 
 
+# Applications and workflows
 
+The config contains the following components:
+
+* Maya, Nuke and Motionbuilder support
+* Shotgun Application Launchers 
+* Publishing, Snapshotting and Version Control
+* A Nuke custom Write Node
+* Shotgun integration
+* A number of minor tools and utilities
+
+In addition to the apps above, you can easily install additional apps and engines once the config has been installed.
 
