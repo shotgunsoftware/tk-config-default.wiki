@@ -27,7 +27,7 @@ the various supported applications. The Shot structure looks like this:
 
 The config contains the following components:
 
-* Maya, Nuke and Motionbuilder support
+* Maya, Nuke, 3dsmax, Hiero, Photoshop and Motionbuilder support
 * Shotgun Application Launchers 
 * Publishing, Snapshotting and Version Control
 * A Nuke custom Write Node
