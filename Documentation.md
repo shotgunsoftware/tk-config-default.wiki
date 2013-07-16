@@ -11,6 +11,13 @@ The file system setup is minimal, focused on providing a demo and overview of Ta
 being a fully featured file system. We strongly suggest that you get in touch with the Tank team
 if you need assistance when setting up file and folder structures with Tank.
 
+# Example Videos
+
+We maintain a separate page with a collection of example videos showing what the default config looks
+like in action. This is a great starting point if you want to get an overview of what the default
+config looks like after it has been installed:
+
+LINKBOX_DOC:17:Example Videos
 
 # File System Overview
 
@@ -35,4 +42,3 @@ The config contains the following components:
 * A number of minor tools and utilities
 
 In addition to the apps above, you can easily install additional apps and engines once the config has been installed.
-
