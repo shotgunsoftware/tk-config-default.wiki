@@ -1,5 +1,8 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.0
+Updates to more recent versions of DCCs, apps and engines. Added desktop support.
+
 # v0.6.5
 Updated frame range app to latest version. Added frame range app to 3dsmax.
 
@@ -239,6 +242,8 @@ Updated starter config to work with Tank 0.12 Release.
 
 # v0.1.0
 Initial Release of the config as a separate component rather than as part of the core distribution.
+
+
 
 
 
