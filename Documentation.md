@@ -1,5 +1,5 @@
-Welcome to the Tank Default Config. This config is for demo purposes and is a good way to get an 
-overview of what apps are available with Tank and how Tank can integrate with an existing pipeline.
+Welcome to the Toolkit Default Config! This config is for demo purposes and is a good way to get an 
+overview of what apps are available and how Toolkit can integrate with an existing pipeline.
 
 The configuration contains a number of different pieces:
 
@@ -7,9 +7,9 @@ The configuration contains a number of different pieces:
 * A set of templates to identify key locations on disk
 * A set of preconfigured engines and apps which are chained together into a workflow.
 
-The file system setup is minimal, focused on providing a demo and overview of Tank rather than
-being a fully featured file system. We strongly suggest that you get in touch with the Tank team
-if you need assistance when setting up file and folder structures with Tank.
+The file system setup is minimal, focused on providing a demo and overview rather than
+being a fully featured file system. We strongly suggest that you get in touch with the Toolkit team
+if you need assistance when setting up file and folder structures.
 
 # Example Videos
 
@@ -26,15 +26,14 @@ pipeline step is similar to a department. Each pipeline step contains work and p
 the various supported applications. The Shot structure looks like this:
 
 <center>
-![Folders](images/folder_structure.png) 
+<img src='images/folder_structure.png' class='drop-shadow'>
 </center>
-
 
 # Applications and workflows
 
 The config contains the following components:
 
-* Maya, Nuke, 3dsmax, Hiero, Photoshop and Motionbuilder support
+* Maya, Nuke, 3dsmax, Hiero, Houdini, Photoshop and Motionbuilder support
 * Shotgun Application Launchers 
 * Publishing, Snapshotting and Version Control
 * A Nuke custom Write Node
