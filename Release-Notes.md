@@ -3,7 +3,7 @@ Welcome to the release notes for this Configuration. Below you will find an over
 # v0.10.3
 **2015-Sep-16**
 
-More QA tweaks for the 0.10 config.
+Updated to use all the latest apps and engines, including the new Shotgun Panel.
 
 # v0.10.2
 **2015-Sep-15**
