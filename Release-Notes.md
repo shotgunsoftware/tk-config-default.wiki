@@ -3,7 +3,7 @@ Welcome to the release notes for this Configuration. Below you will find an over
 # v0.13.2
 **2015-Nov-30**
 
-Updated shotgun panel to include new generic tasks.
+Updates to accompany houdini engine update
 
 # v0.13.1
 **2015-Nov-30**
