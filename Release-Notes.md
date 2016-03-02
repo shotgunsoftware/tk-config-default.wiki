@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.15.1
+**2016-Mar-02**
+
+Adds the new workfiles 2 application.
+
 # v0.15.0
 **2016-Mar-02**
 
@@ -395,6 +400,8 @@ Updated starter config to work with Tank 0.12 Release.
 
 # v0.1.0
 Initial Release of the config as a separate component rather than as part of the core distribution.
+
+
 
 
 
