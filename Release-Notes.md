@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.16.6
+**2016-Sep-02**
+
+Due to some recent updates to our bundles, we no longer require multiple versions of the same framework being installed.
+
 # v0.16.5
 **2016-Aug-17**
 
@@ -480,6 +485,8 @@ Updated starter config to work with Tank 0.12 Release.
 
 # v0.1.0
 Initial Release of the config as a separate component rather than as part of the core distribution.
+
+
 
 
 
