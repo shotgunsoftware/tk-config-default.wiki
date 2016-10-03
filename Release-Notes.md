@@ -1,5 +1,10 @@
 Welcome to the release notes for this Configuration. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.16.8
+**2016-Oct-03**
+
+Removes tk-3dsmax. That engine is now deprecated. For 3ds Max integration for versions 2015+, the tk-3dsmaxplus engine should be used.
+
 # v0.16.7
 **2016-Sep-22**
 
